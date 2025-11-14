@@ -1,0 +1,5 @@
+Placeholder brochure
+
+This is a placeholder PDF file named brochure.pdf. Replace this file with the real brochure PDF to provide users with the actual document.
+
+To replace: place the real brochure PDF at `frontend/public/brochure.pdf` (overwrite this file).
